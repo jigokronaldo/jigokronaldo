@@ -1,4 +1,4 @@
-<img src="./dawn.png" width="100%" alt="오늘의 기술로 내일을 그려내는 개발자 서재민입니다">
+<img src="./dawn-ko.png" width="100%" alt="오늘의 기술로 내일을 그려내는 개발자 서재민입니다">
 
 <p align="center">
   <a href="https://github.com/jigokronaldo/JMB"><picture><source
