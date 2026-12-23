@@ -2,8 +2,8 @@
 
 <p align="center">
   <a href="https://github.com/jigokronaldo/JMB"><picture><source
-    media="(max-width: 720px)" srcset="./jmb-compact.png"><img
-    src="./jmb.png" width="50%" alt="JMB 소스 코드 · Swift와 WebKit으로 만든 Mac, iPhone, iPad 브라우저"></picture></a><a href="https://github.com/Cobweb2026gbsw/Cobweb2026"><picture><source
+    media="(max-width: 720px)" srcset="./jmb-pixel-compact.png"><img
+    src="./jmb-pixel.png" width="50%" alt="JMB 소스 코드 · Swift와 WebKit으로 만든 Mac, iPhone, iPad 브라우저"></picture></a><a href="https://github.com/Cobweb2026gbsw/Cobweb2026"><picture><source
     media="(max-width: 720px)" srcset="./cobweb-compact.png"><img
     src="./cobweb.png" width="50%" alt="COBWEB 소스 코드 · React와 Spring Boot로 만든 알고리즘 문제 풀이 플랫폼"></picture></a>
 </p>
